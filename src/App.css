@@ -1,0 +1,62 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+h1 {
+  color: #333;
+}
+
+.filter input {
+  margin: 5px;
+  padding: 8px;
+  font-size: 14px;
+  width: 150px;
+}
+
+.movie-form {
+  margin: 20px 0;
+}
+
+.movie-form input {
+  margin: 5px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.movie-form button {
+  padding: 8px 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.movie-form button:hover {
+  background-color: #45a049;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.movie-card {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
